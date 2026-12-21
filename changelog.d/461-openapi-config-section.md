@@ -1,0 +1,1 @@
+Phase 9: moved the OpenAPI exposure flag out of the notifications config section into its own `openapi` section (`backend/src/config/sections/openapi.ts`); `app.ts` now reads `config.openapi.expose`. Same env var (`EXPOSE_OPENAPI`) and production default (off). No behaviour change. Closes #461.
